@@ -1,0 +1,31 @@
+# Allowed commands configuration
+# This file defines which commands and flags are allowed to be executed by the MCP server
+
+- command: terraform
+  description: Terraform CLI for managing infrastructure as code
+  requiresConfirmation: true
+  allowedSubcommands:
+    - init
+    - plan
+    - apply
+    - destroy
+    - validate
+    - fmt
+    - show
+    - output
+    - state
+    - workspace
+  allowedFlags:
+    - -auto-approve
+    - -var
+    - -var-file
+    - -target
+    - -lock
+    - -input
+    - -out
+    - -json
+    - -compact-warnings
+    - -no-color
+    - -refresh
+    - -upgrade
+    - -reconfigure

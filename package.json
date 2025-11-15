@@ -1,0 +1,33 @@
+{
+  "name": "infrastructure-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for safely executing Terraform commands",
+  "main": "src/index.ts",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "infrastructure-mcp": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "test": "bun test",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "lint": "echo 'Linting not configured yet'"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "terraform",
+    "infrastructure",
+    "iac",
+    "infrastructure-as-code"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
